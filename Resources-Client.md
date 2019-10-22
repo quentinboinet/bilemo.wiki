@@ -14,5 +14,6 @@ Ce sont eux qui auront un accès à l'API via authentification avec JWT.
 * get => récupère uniquement "name" et uniquement autorisée pour l'intégration en tant que subresource dans le requête GET sur Mobile. 
 2. Collection
 * Aucune opération permise sur la collection.
-  
+
+### Filtres :
 ### Validation : 
