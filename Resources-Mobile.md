@@ -14,5 +14,12 @@ Contient la liste des produits de BileMo.
 * get => tous les attributs
 2. Collection
 * get => tous les attributs SAUF la description
+
+### Filtres : 
+* Pagination : 10 items/page
+* Par Brand name : exact
+* Par model : partial
+* Par year : between, lt, lte, gt, gte
+* Par ClientMobile price : between, lt, lte, gt, gte
   
 ### Validation : 
