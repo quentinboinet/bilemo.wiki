@@ -1,0 +1,18 @@
+# Mobile
+
+Contient la liste des produits de BileMo.
+### Attributs : 
+* id
+* brand : integer not null, contient l'id de la marque du mobile (référence à la ressource Brand)
+* model : string not null, le nom du modèle du mobile
+* year : integer not null, l'année de commercialisation du mobile
+* picture : string, contient le lien vers l'image du mobile
+* description : text, contient la description du mobile
+
+### Opérations :
+1. Item
+* get => tous les attributs
+2. Collection
+* get => tous les attributs SAUF la description
+  
+### Validation : 
