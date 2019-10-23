@@ -23,4 +23,6 @@ Contient la liste des produits de BileMo.
 * Par ClientMobile price : between, lt, lte, gt, gte
   
 ### Validation : 
-* model : not null (message = "Le modèle ne peut pas être vide."), longueur min 2 (message = "Le modèle du mobile doit contenir au minimum 2 caractères.")
+* model : not blank (message = "Le modèle ne peut pas être vide."), longueur min 2 (message = "Le modèle du mobile doit contenir au minimum 2 caractères.")
+* description : longueur min 50 (message = "La description du mobile doit contenir au minimum 50 caractères.")
+* year : not blank (message = "L'année du mobile ne peut pas être vide."), type integer (message = "L'année du mobile doit être un nombre.")
