@@ -16,4 +16,6 @@ Ce sont eux qui auront un accès à l'API via authentification avec JWT.
 * Aucune opération permise sur la collection.
 
 ### Filtres :
-### Validation : 
+### Validation :
+* name : not blank (message = "Le nom du client ne peut être vide."), longueur min 2 (message = "Le nom du client doit contenir au minimum 2 caractères.")
+* email : not blank (message = "L'adresse e-mail ne peut être vide."), type email (message = "L'adresse e-mail n'est pas sous un format correct.") 
