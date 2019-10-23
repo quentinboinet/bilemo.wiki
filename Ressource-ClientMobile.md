@@ -17,4 +17,4 @@ Aucune opération permise sur la collection.
 ### Filtres :
 ### Validation : 
 * stock : not blank (message = "La valeur du stock ne peut être vide."), type integer (message = "Le stock doit être un nombre.")
-* price : not blank (message = "Le prix entré ne peut être vide."), type integer (message = "Le prix entré doit être un nombre.")
+* price : not blank (message = "Le prix entré ne peut être vide."), type float (message = "Le prix entré doit être un nombre.")
