@@ -14,4 +14,4 @@ Contient la liste des marques de mobiles de BileMo.
 ### Filtres : 
   
 ### Validation :
-* name : not null (message = "La marque ne peut pas être vide."), longueur 2 caractères mini (message = "Le nom de la marque doit contenir au minimum 2 caractères.") 
+* name : not blank (message = "La marque ne peut pas être vide."), longueur 2 caractères mini (message = "Le nom de la marque doit contenir au minimum 2 caractères.") 
