@@ -1,5 +1,6 @@
 L'authentification est réalisée avec un système de JWT et le bundle LexikJWTAuthenticationBundle.
 Cela permet aux clients de BileMo de s'authentifier afin d'accéder aux ressources de l'API.
+Le token délivré à une durée de vie de 1h.
 
 # Login
 
@@ -19,7 +20,7 @@ Si l'authentification a fonctionné, la réponse donnera au client les informati
 * token : le token d'authentification qui devra être envoyé dans toutes les requêtes du client à l'API
 * name : le nom du client authentifié
 * roles : les rôles que vous detenez avec ce compte
-
+* expiresAt : la date/heure à laquelle le token expirera
 # Erreur
 
 ### Identifiants invalides
