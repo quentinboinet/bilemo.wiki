@@ -39,6 +39,18 @@ Dans le cas où le couple e-mail/mot de passe envoyé est incorrect, le message 
 >
 >}
 
+### Token non trouvé
+
+Si, pour une raison inconnue, le token n'est pas renseigné ou trouvé dans la requête du client à l'API, alors le message d'erreur suivant est renvoyé : 
+
+>{
+>
+>    "status": "403 Forbidden",
+>
+>    "message": "Le token d'authentification est introuvable."
+>
+>}
+
 ### Token invalide
 
 Dans le cas où le token envoyé dans les requêtes du client pour accéder aux ressources de l'API est incorrect (faux ou délai expiré), le message suivant sera renvoyé : 
