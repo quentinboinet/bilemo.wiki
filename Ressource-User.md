@@ -21,5 +21,5 @@ Ils ne vont pas interagir avec l'API mais les clients de BileMo pourront y avoir
 ### Validation : 
 * username : not blank (message = "Le nom d'utilisateur ne peut être vide."), longueur min 2 (message = "Le nom d'utilisateur doit contenir au minimum 2 caractères.")
 * email : not blank (message = "L'adresse e-mail ne peut pas être vide."), type email (message = "L'adresse e-mail n'est pas sous un format correct.")
-* firstName : not blank (message = "Le prénom ne peut être vide."), longueur min 2 (message = "Le prénom doit contenir au minimum 2 caractères.")
-* lastName : not blank (message = "Le nom de famille ne peut être vide."), longueur min 2 (message = "Le nom de famille doit contenir au minimum 2 caractères.")
+* firstName : longueur min 2 (message = "Le prénom doit contenir au minimum 2 caractères.")
+* lastName : longueur min 2 (message = "Le nom de famille doit contenir au minimum 2 caractères.")
