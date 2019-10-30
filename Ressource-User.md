@@ -16,10 +16,12 @@ Ils ne vont pas interagir avec l'API mais les clients de BileMo pourront y avoir
 * get => récupère tous les champs exceptés password et clientId. Ce dernier n'est en effet pas requis car le client connecté récupère uniquement les User lui étant associés.
 2. Collection
 * get => récupère tous les champs exceptés password et clientId. Ce dernier n'est en effet pas requis car le client connecté récupère uniquement les User lui étant associés.
+* post => username, email, password, firstName, lastName.
 
 ### Filtres :
 ### Validation : 
 * username : not blank (message = "Le nom d'utilisateur ne peut être vide."), longueur min 2 (message = "Le nom d'utilisateur doit contenir au minimum 2 caractères.")
 * email : not blank (message = "L'adresse e-mail ne peut pas être vide."), type email (message = "L'adresse e-mail n'est pas sous un format correct.")
+* password : not blank (message = "Le mot de passe ne peut être vide."), longueur min 5 (message = "Le mot de passe doit contenir au minimum 5 caractères.")
 * firstName : longueur min 2 (message = "Le prénom doit contenir au minimum 2 caractères.")
 * lastName : longueur min 2 (message = "Le nom de famille doit contenir au minimum 2 caractères.")
