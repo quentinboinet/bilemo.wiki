@@ -3,4 +3,4 @@ Celui-ci contient toutes les informations nécessaires pour la compréhension de
 
 Vue globale de la base de données : 
 
-![](https://raw.githubusercontent.com/quentinboinet/bilemo/master/UML/Classes/diagramme_classes.png)
+![](https://raw.githubusercontent.com/quentinboinet/bilemo/authentification/UML/Classes/diagramme_classes.png)
