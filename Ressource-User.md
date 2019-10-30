@@ -13,11 +13,13 @@ Ils ne vont pas interagir avec l'API mais les clients de BileMo pourront y avoir
 
 ### Opérations :
 1. Item
-* get => récupère uniquement "name" et uniquement autorisée pour l'intégration en tant que subresource dans le requête GET sur Mobile. 
+* get => récupère tous les champs exceptés password et clientId. Ce dernier n'est en effet pas requis car le client connecté récupère uniquement les User lui étant associés.
 2. Collection
-* get => Aucune opération permise sur la collection.
+* get => récupère tous les champs exceptés password et clientId. Ce dernier n'est en effet pas requis car le client connecté récupère uniquement les User lui étant associés.
 
 ### Filtres :
-### Validation :
-* name : not blank (message = "Le nom du client ne peut être vide."), longueur min 2 (message = "Le nom du client doit contenir au minimum 2 caractères.")
-* email : not blank (message = "L'adresse e-mail ne peut être vide."), type email (message = "L'adresse e-mail n'est pas sous un format correct.") 
+### Validation : 
+* username : not blank (message = "Le nom d'utilisateur ne peut être vide."), longueur min 2 (message = "Le nom d'utilisateur doit contenir au minimum 2 caractères.")
+* email : not blank (message = "L'adresse e-mail ne peut pas être vide."), type email (message = "L'adresse e-mail n'est pas sous un format correct.")
+* firstName : not blank (message = "Le prénom ne peut être vide."), longueur min 2 (message = "Le prénom doit contenir au minimum 2 caractères.")
+* lastName : not blank (message = "Le nom de famille ne peut être vide."), longueur min 2 (message = "Le nom de famille doit contenir au minimum 2 caractères.")
