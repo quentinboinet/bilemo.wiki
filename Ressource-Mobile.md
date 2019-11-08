@@ -22,7 +22,7 @@ Contient la liste des produits de BileMo.
 * Par Brand name : exact
 * Par model : partial
 * Par year : between, lt, lte, gt, gte
-* Par ClientMobile price : between, lt, lte, gt, gte
+* Par price : between, lt, lte, gt, gte
   
 ### Validation : 
 * model : not blank (message = "Le modèle ne peut pas être vide."), longueur min 2 (message = "Le modèle du mobile doit contenir au minimum 2 caractères.")
