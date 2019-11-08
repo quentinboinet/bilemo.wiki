@@ -19,6 +19,7 @@ Ils ne vont pas interagir avec l'API mais les clients de BileMo pourront y avoir
 * post => username, email, password, firstName, lastName.
 
 ### Filtres :
+* Username : partial
 * Pagination : 10 items/page
 ### Validation : 
 * username : not blank (message = "Le nom d'utilisateur ne peut être vide."), longueur min 2 (message = "Le nom d'utilisateur doit contenir au minimum 2 caractères.")
